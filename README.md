@@ -35,6 +35,22 @@ Think: “assistant + toolbelt + automation runtime”.
 
 ---
 
+## Beginner Commands You Should Know
+
+### In chat
+- `/new` or `/reset` → start a clean session
+- `/status` → quick runtime/model/status card
+- `/doctor` → health check and troubleshooting hints
+- `/config` → open/configure key settings
+
+### In terminal
+- `openclaw status` → local runtime health/status
+- `openclaw gateway status` → gateway daemon status
+- `openclaw gateway restart` → restart gateway cleanly
+- `openclaw help` → full CLI command list
+
+---
+
 ## How OpenClaw Works (Beginner Mental Model)
 
 1. You send a message in a channel (or run a scheduled trigger).
@@ -57,36 +73,26 @@ Helpful docs:
 
 > Tip: start with 3–5 skills and master workflows before installing everything.
 
-### 1) `github`
-- **Use for:** issues, PRs, CI checks, repo automation
-- **Why beginner-friendly:** huge ROI for coding workflows
+### Core starter skills
+1. `github` — issues, PRs, CI checks, repo automation
+2. `gh-issues` — issue triage + PR orchestration
+3. `calendar` — scheduling and meeting workflows
+4. `Productivity` — focus systems and execution routines
+5. `weather` — practical daily automations
 
-### 2) `gh-issues`
-- **Use for:** issue triage + PR workflow orchestration
-- **Why beginner-friendly:** bridges planning and shipping
+### Great next skills
+6. `healthcheck` — security posture and hardening checks
+7. `tmux` — remote terminal workflows
+8. `copywriter` — better UX/product messaging
+9. `frontend-design` — cleaner UI decisions
+10. `oracle` — robust oracle CLI patterns
+11. `skill-creator` — build/maintain your own skills
+12. `clawhub` — discover/install/publish skills
 
-### 3) `calendar`
-- **Use for:** scheduling, event management, planning
-- **Why beginner-friendly:** immediate personal productivity gains
-
-### 4) `Productivity`
-- **Use for:** focus systems, planning cadence, execution routines
-- **Why beginner-friendly:** works even before deep technical setup
-
-### 5) `weather`
-- **Use for:** daily forecast checks and practical reminders
-- **Why beginner-friendly:** simple, visible automation wins
-
-### 6) `tmux`
-- **Use for:** remote terminal task control
-- **Why beginner-friendly:** unlocks robust CLI workflows once basics are done
-
-### 7) `stock-market-pro` / `us-stock-analysis` *(optional niche)*
-- **Use for:** personal market analysis and reports
-- **Why beginner-friendly:** good example of skill + tool composition
-
-### 8) `copywriter` / `frontend-design` *(builder add-ons)*
-- **Use for:** better UX copy and UI structure in side projects
+### Optional niche skills
+- `stock-market-pro`, `us-stock-analysis`, `day-trading-investor-pro`
+- `video-frames` for ffmpeg extraction workflows
+- `wacli` for WhatsApp operations
 
 Find more skills:
 - https://clawhub.com
@@ -131,12 +137,43 @@ Find more skills:
 
 ---
 
+## Power Tips for Beginners
+
+- **Use multiple agents for parallel work.**
+  Example: one agent researches, another writes docs, another handles GitHub checks.
+
+- **When changing behavior/personality, update `SOUL.md`.**
+  If you ask your bot to change how it behaves long-term, explicitly tell it to update `SOUL.md` so changes persist.
+
+- **Use memory intentionally.**
+  - Daily/raw notes → `memory/YYYY-MM-DD.md`
+  - Curated long-term memory → `MEMORY.md`
+
+- **Prefer small, composable automations.**
+  Start with one heartbeat checklist and one weekly cron before scaling.
+
+- **Validate with dry runs first.**
+  For anything external (messages, destructive ops), test in low-risk mode.
+
+---
+
+## Security Basics (Do This Early)
+
+- **Don’t expose OpenClaw on a public open port.**
+- **Use Tailscale (or equivalent private network) for remote access.**
+- Keep auth tokens scoped and rotated.
+- Keep OpenClaw and skills updated.
+- Run periodic hardening checks (`healthcheck` skill).
+
+---
+
 ## Suggested Beginner Stack (Practical)
 
 - **Channel:** Telegram
-- **Core skills:** `github`, `calendar`, `Productivity`, `weather`
+- **Core skills:** `github`, `calendar`, `Productivity`, `weather`, `healthcheck`
 - **Cadence:** 2–4 heartbeat checks/day + 1 weekly review task
 - **Safety:** start read-only, then enable write/actions once trusted
+- **Remote access:** private network only (e.g., Tailscale)
 
 ---
 
