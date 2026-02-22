@@ -96,6 +96,23 @@ Helpful docs:
 
 Find more skills:
 - https://clawhub.com
+- https://github.com/VoltAgent/awesome-openclaw-skills
+
+---
+
+## Community Awesome Lists You Should Follow
+
+- **Awesome OpenClaw Skills** (large skill catalog)
+  - https://github.com/VoltAgent/awesome-openclaw-skills
+- **Awesome OpenClaw Use Cases** (real-world workflows)
+  - https://github.com/hesamsheikh/awesome-openclaw-usecases
+- **Awesome OpenClaw** (resources, guides, ecosystem links)
+  - https://github.com/SamurAIGPT/awesome-openclaw
+
+### What to take from them (beginner summary)
+- From **VoltAgent** list: skill discovery by category (coding, productivity, browser automation, research, security, PKM, etc.)
+- From **hesamsheikh** list: practical “copy this workflow” use cases that actually run day-to-day
+- From **SamurAIGPT** list: broad ecosystem map (official resources, tutorials, integrations, security notes)
 
 ---
 
@@ -122,18 +139,68 @@ Find more skills:
 - Inbox/calendar sweeper with morning briefing
 - Lightweight reminders with heartbeat/cron
 - Personal “focus coach” with check-ins
+- Autonomous project management with parallel sub-agents
+- Family calendar + household assistant
+- Custom morning brief (news + tasks + priorities)
+- Multi-channel personal assistant (Telegram/Slack/email/calendar)
+- Inbox de-clutter (newsletter summaries)
+- Personal CRM from email + calendar
 
 ## Coding
 - GitHub issue triage + PR status digests
 - CI failure summarizer with actionable next steps
 - Release checklist automation
 - Repo health audits and recurring maintenance reminders
+- Multi-agent coding team (researcher/dev/reviewer roles)
+- Project state management with auto context capture
+- n8n workflow orchestration for controlled API automations
+- Self-healing home server checks + remediation playbooks
 
 ## Second Brain / Memory
 - Capture key decisions to `memory/YYYY-MM-DD.md`
 - Distill important lessons into `MEMORY.md`
 - Search memory before acting on prior context
 - Build recurring “review and summarize” routines
+- Semantic memory search over markdown notes
+- Personal knowledge base (RAG-style ingestion from links/docs)
+- Memory dashboard + searchable archive workflows
+
+## Content / Research
+- Daily Reddit digest
+- Daily YouTube digest
+- Multi-source tech news digest
+- X account/content analysis
+- YouTube content pipeline automation
+- Multi-agent content factory (research → write → thumbnail)
+- Earnings tracker and market/news briefing workflows
+- Market research to MVP ideation pipeline
+
+## Operations / Business
+- Multi-channel customer support assistant
+- Event guest confirmation via AI calling workflows
+- Phone-based personal assistant (voice/SMS)
+- Dynamic dashboard with parallel data pulls
+- Health & symptom tracking with reminder loops
+
+---
+
+## Expanded Skill Discovery (from Community Lists)
+
+If you want to quickly pick high-impact categories, start here:
+
+- **Git & GitHub**
+- **Productivity & Tasks**
+- **Search & Research**
+- **Browser & Automation**
+- **DevOps & Cloud**
+- **Calendar & Scheduling**
+- **Notes / PKM / Memory**
+- **Security & Passwords**
+- **Communication**
+- **CLI Utilities**
+
+For full category indexes and thousands of skill entries, use:
+- https://github.com/VoltAgent/awesome-openclaw-skills
 
 ---
 
@@ -164,6 +231,7 @@ Find more skills:
 - Keep auth tokens scoped and rotated.
 - Keep OpenClaw and skills updated.
 - Run periodic hardening checks (`healthcheck` skill).
+- Review third-party skills before installation.
 
 ---
 
@@ -184,6 +252,18 @@ Find more skills:
 - Includes real examples/screenshots/logs
 - States limitations and failure modes
 - Maintained recently (or explicitly archived)
+
+---
+
+## Attribution / Sources Imported
+
+This list incorporates and adapts ideas, categories, and workflow inspirations from:
+
+- https://github.com/VoltAgent/awesome-openclaw-skills
+- https://github.com/hesamsheikh/awesome-openclaw-usecases
+- https://github.com/SamurAIGPT/awesome-openclaw
+
+Please star and follow those repos for the full, frequently updated catalogs.
 
 ---
 
